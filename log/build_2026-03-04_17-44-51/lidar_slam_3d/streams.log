@@ -1,0 +1,57 @@
+[1.677s] Invoking command in '/home/keerthi/ros_demo/src/lidar_slam_3d': PYTHONPATH=/home/keerthi/ros_demo/build/lidar_slam_3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_slam_3d build --build-base /home/keerthi/ros_demo/build/lidar_slam_3d/build install --record /home/keerthi/ros_demo/build/lidar_slam_3d/install.log --single-version-externally-managed install_data
+[2.134s] running egg_info
+[2.136s] creating ../../build/lidar_slam_3d/lidar_slam_3d.egg-info
+[2.137s] writing ../../build/lidar_slam_3d/lidar_slam_3d.egg-info/PKG-INFO
+[2.137s] writing dependency_links to ../../build/lidar_slam_3d/lidar_slam_3d.egg-info/dependency_links.txt
+[2.137s] writing entry points to ../../build/lidar_slam_3d/lidar_slam_3d.egg-info/entry_points.txt
+[2.137s] writing requirements to ../../build/lidar_slam_3d/lidar_slam_3d.egg-info/requires.txt
+[2.137s] writing top-level names to ../../build/lidar_slam_3d/lidar_slam_3d.egg-info/top_level.txt
+[2.137s] writing manifest file '../../build/lidar_slam_3d/lidar_slam_3d.egg-info/SOURCES.txt'
+[2.139s] reading manifest file '../../build/lidar_slam_3d/lidar_slam_3d.egg-info/SOURCES.txt'
+[2.141s] writing manifest file '../../build/lidar_slam_3d/lidar_slam_3d.egg-info/SOURCES.txt'
+[2.141s] running build
+[2.141s] running build_py
+[2.143s] creating /home/keerthi/ros_demo/build/lidar_slam_3d/build
+[2.143s] creating /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib
+[2.143s] creating /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d
+[2.144s] copying lidar_slam_3d/slam_node.py -> /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d
+[2.144s] copying lidar_slam_3d/__init__.py -> /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d
+[2.147s] copying lidar_slam_3d/occupancy_grid_node.py -> /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d
+[2.147s] copying lidar_slam_3d/world_model.py -> /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d
+[2.147s] copying lidar_slam_3d/lidar_simulator_node.py -> /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d
+[2.148s] copying lidar_slam_3d/world_visualizer_node.py -> /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d
+[2.148s] running install
+[2.148s] running install_lib
+[2.148s] creating /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d
+[2.148s] copying /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d/slam_node.py -> /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d
+[2.148s] copying /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d/__init__.py -> /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d
+[2.148s] copying /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d/occupancy_grid_node.py -> /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d
+[2.148s] copying /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d/world_model.py -> /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d
+[2.148s] copying /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d/lidar_simulator_node.py -> /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d
+[2.148s] copying /home/keerthi/ros_demo/build/lidar_slam_3d/build/lib/lidar_slam_3d/world_visualizer_node.py -> /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d
+[2.149s] byte-compiling /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d/slam_node.py to slam_node.cpython-310.pyc
+[2.157s] byte-compiling /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d/__init__.py to __init__.cpython-310.pyc
+[2.157s] byte-compiling /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d/occupancy_grid_node.py to occupancy_grid_node.cpython-310.pyc
+[2.157s] byte-compiling /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d/world_model.py to world_model.cpython-310.pyc
+[2.160s] byte-compiling /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d/lidar_simulator_node.py to lidar_simulator_node.cpython-310.pyc
+[2.163s] byte-compiling /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d/world_visualizer_node.py to world_visualizer_node.cpython-310.pyc
+[2.165s] running install_data
+[2.166s] creating /home/keerthi/ros_demo/install/lidar_slam_3d/share/ament_index
+[2.166s] creating /home/keerthi/ros_demo/install/lidar_slam_3d/share/ament_index/resource_index
+[2.166s] creating /home/keerthi/ros_demo/install/lidar_slam_3d/share/ament_index/resource_index/packages
+[2.166s] copying resource/lidar_slam_3d -> /home/keerthi/ros_demo/install/lidar_slam_3d/share/ament_index/resource_index/packages
+[2.167s] copying package.xml -> /home/keerthi/ros_demo/install/lidar_slam_3d/share/lidar_slam_3d
+[2.167s] creating /home/keerthi/ros_demo/install/lidar_slam_3d/share/lidar_slam_3d/launch
+[2.167s] copying launch/slam_launch.py -> /home/keerthi/ros_demo/install/lidar_slam_3d/share/lidar_slam_3d/launch
+[2.167s] copying launch/lidar_only_launch.py -> /home/keerthi/ros_demo/install/lidar_slam_3d/share/lidar_slam_3d/launch
+[2.167s] creating /home/keerthi/ros_demo/install/lidar_slam_3d/share/lidar_slam_3d/config
+[2.167s] copying config/slam_viz.rviz -> /home/keerthi/ros_demo/install/lidar_slam_3d/share/lidar_slam_3d/config
+[2.168s] running install_egg_info
+[2.171s] Copying ../../build/lidar_slam_3d/lidar_slam_3d.egg-info to /home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages/lidar_slam_3d-1.0.0-py3.10.egg-info
+[2.172s] running install_scripts
+[2.215s] Installing lidar_simulator script to /home/keerthi/ros_demo/install/lidar_slam_3d/lib/lidar_slam_3d
+[2.215s] Installing occupancy_grid_mapper script to /home/keerthi/ros_demo/install/lidar_slam_3d/lib/lidar_slam_3d
+[2.215s] Installing slam_node script to /home/keerthi/ros_demo/install/lidar_slam_3d/lib/lidar_slam_3d
+[2.217s] Installing world_visualizer script to /home/keerthi/ros_demo/install/lidar_slam_3d/lib/lidar_slam_3d
+[2.217s] writing list of installed files to '/home/keerthi/ros_demo/build/lidar_slam_3d/install.log'
+[2.268s] Invoked command in '/home/keerthi/ros_demo/src/lidar_slam_3d' returned '0': PYTHONPATH=/home/keerthi/ros_demo/build/lidar_slam_3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/keerthi/ros_demo/install/lidar_slam_3d/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_slam_3d build --build-base /home/keerthi/ros_demo/build/lidar_slam_3d/build install --record /home/keerthi/ros_demo/build/lidar_slam_3d/install.log --single-version-externally-managed install_data

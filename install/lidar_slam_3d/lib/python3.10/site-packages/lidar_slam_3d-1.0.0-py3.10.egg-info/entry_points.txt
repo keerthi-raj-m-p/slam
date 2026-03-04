@@ -1,0 +1,6 @@
+[console_scripts]
+lidar_simulator = lidar_slam_3d.lidar_simulator_node:main
+occupancy_grid_mapper = lidar_slam_3d.occupancy_grid_node:main
+slam_node = lidar_slam_3d.slam_node:main
+world_visualizer = lidar_slam_3d.world_visualizer_node:main
+

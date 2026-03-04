@@ -1,0 +1,13 @@
+Metadata-Version: 2.1
+Name: lidar-slam-3d
+Version: 1.0.0
+Summary: 3D LiDAR SLAM with synthetic dataset generation and ICP mapping
+Home-page: UNKNOWN
+Maintainer: keerthi
+Maintainer-email: keerthi@todo.todo
+License: MIT
+Platform: UNKNOWN
+Provides-Extra: test
+
+UNKNOWN
+
